@@ -1,0 +1,270 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "The Boxy Tee",
+      "category": "Tops",
+      "price": 899,
+      "color": "Cloud",
+      "tag": "Bestseller",
+      "inventory": 16,
+      "image": "https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=800&q=85",
+      "description": "A heavyweight everyday tee with a relaxed shoulder and an easy, boxy cut.",
+      "discount": 10
+    },
+    {
+      "id": 2,
+      "name": "Easy Denim",
+      "category": "Bottoms",
+      "price": 1899,
+      "color": "Washed blue",
+      "tag": "New",
+      "inventory": 12,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=85",
+      "description": "Loose through the leg, grounded at the waist. The pair you reach for without thinking."
+    },
+    {
+      "id": 3,
+      "name": "The Overshirt",
+      "category": "Layers",
+      "price": 1699,
+      "color": "Deep olive",
+      "tag": "",
+      "inventory": 8,
+      "image": "https://images.unsplash.com/photo-1496217590455-aa63a8350eea?auto=format&fit=crop&w=800&q=85",
+      "description": "Cut from soft twill with room for a tee underneath. Layer it, live in it."
+    },
+    {
+      "id": 4,
+      "name": "Wide Leg Trouser",
+      "category": "Bottoms",
+      "price": 1799,
+      "color": "Stone",
+      "tag": "New",
+      "inventory": 11,
+      "image": "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?auto=format&fit=crop&w=800&q=85",
+      "description": "An effortless wide-leg shape in a light, softly structured cotton blend."
+    },
+    {
+      "id": 5,
+      "name": "Soft Rib Tank",
+      "category": "Tops",
+      "price": 699,
+      "color": "Ecru",
+      "tag": "",
+      "inventory": 16,
+      "image": "https://images.unsplash.com/photo-1616006897093-5e4635c0de35?auto=format&fit=crop&w=800&q=85",
+      "description": "A close-fitting ribbed tank with a slightly cropped, considered length."
+    },
+    {
+      "id": 6,
+      "name": "Studio Hoodie",
+      "category": "Layers",
+      "price": 2199,
+      "color": "Charcoal",
+      "tag": "Bestseller",
+      "inventory": 7,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85",
+      "description": "The just-right hoodie: brushed inside, sculpted hood, dropped shoulder."
+    },
+    {
+      "id": 7,
+      "name": "Baggy Jean",
+      "category": "Bottoms",
+      "price": 1999,
+      "color": "Faded black",
+      "tag": "",
+      "inventory": 13,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85",
+      "description": "A low-slung, loose-fit jean with a lived-in wash and generous stack."
+    },
+    {
+      "id": 8,
+      "name": "Carryall Tote",
+      "category": "Layers",
+      "price": 1099,
+      "color": "Natural canvas",
+      "tag": "",
+      "inventory": 21,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85",
+      "description": "A no-fuss everyday tote with a roomy interior and durable canvas body."
+    }
+  ],
+  "orders": [
+    {
+      "reference": "OVR-061995",
+      "createdAt": "2026-09-06T09:59:32.025Z",
+      "status": "confirmed",
+      "deliveryStatus": "Delivered",
+      "paymentMethod": "cod",
+      "customer": {
+        "name": "khushi",
+        "email": "khushikhokhariya2008@gmail.com",
+        "phone": "4567654381",
+        "address": "katargam",
+        "city": "Surat",
+        "pincode": "395004"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "The Boxy Tee",
+          "price": 899,
+          "qty": 1,
+          "size": "M",
+          "image": "https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=800&q=85"
+        }
+      ],
+      "subtotal": 899,
+      "shipping": 99,
+      "total": 998
+    },
+    {
+      "reference": "OVR-34105A",
+      "createdAt": "2026-09-06T10:08:14.416Z",
+      "status": "paid",
+      "deliveryStatus": "Shipped",
+      "paymentMethod": "upi",
+      "customer": {
+        "name": "M",
+        "email": "malayrijiya45@gmail.com",
+        "phone": "6823741230",
+        "address": "Katargam",
+        "city": "Surat",
+        "pincode": "395004"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "The Boxy Tee",
+          "price": 899,
+          "qty": 1,
+          "size": "M",
+          "image": "https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=800&q=85"
+        }
+      ],
+      "subtotal": 899,
+      "shipping": 99,
+      "total": 998
+    },
+    {
+      "reference": "OVR-A6B0B5",
+      "createdAt": "2026-09-06T10:20:14.210Z",
+      "status": "paid",
+      "deliveryStatus": "Delivered",
+      "paymentMethod": "upi",
+      "customer": {
+        "name": "M",
+        "email": "malayrijiya45@gmail.com",
+        "phone": "8732824478",
+        "address": "Katargam",
+        "city": "Surat",
+        "pincode": "395004"
+      },
+      "items": [
+        {
+          "id": 3,
+          "name": "The Overshirt",
+          "price": 1699,
+          "qty": 1,
+          "size": "M",
+          "image": "https://images.unsplash.com/photo-1496217590455-aa63a8350eea?auto=format&fit=crop&w=800&q=85"
+        }
+      ],
+      "subtotal": 1699,
+      "shipping": 99,
+      "total": 1798
+    },
+    {
+      "reference": "OVR-5898B1",
+      "createdAt": "2026-09-06T11:10:43.490Z",
+      "status": "paid",
+      "deliveryStatus": "Processing",
+      "paymentMethod": "upi",
+      "customer": {
+        "name": "M",
+        "email": "malayrijiya45@gmail.com",
+        "phone": "1234567890",
+        "address": "Katargam",
+        "city": "Surat",
+        "pincode": "395004"
+      },
+      "items": [
+        {
+          "id": 1788691372267,
+          "name": "white top",
+          "price": 999,
+          "qty": 1,
+          "size": "M",
+          "image": "https://unsplash.com/photos/woman-in-white-off-shoulder-dress-uR51HXLO7G0"
+        }
+      ],
+      "subtotal": 999,
+      "shipping": 99,
+      "total": 1098
+    },
+    {
+      "reference": "OVR-58D3BF",
+      "createdAt": "2026-09-07T04:42:26.204Z",
+      "status": "paid",
+      "deliveryStatus": "Shipped",
+      "paymentMethod": "upi",
+      "customer": {
+        "name": "M",
+        "email": "malayrijiya45@gmail.com",
+        "phone": "9510193783",
+        "address": "ashirvad hights , 1401",
+        "city": "Surat",
+        "pincode": "395004"
+      },
+      "items": [
+        {
+          "id": 7,
+          "name": "Baggy Jean",
+          "price": 1999,
+          "qty": 1,
+          "size": "M",
+          "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85"
+        }
+      ],
+      "subtotal": 1999,
+      "shipping": 99,
+      "total": 2098
+    }
+  ],
+  "subscribers": [],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@ovrthnk.com",
+      "password": "admin",
+      "role": "admin",
+      "wishlist": []
+    },
+    {
+      "id": 1788684930752,
+      "name": "Lucky",
+      "email": "lucky@gmail.com",
+      "password": "luckyt123",
+      "role": "user",
+      "wishlist": []
+    },
+    {
+      "id": 1788687958432,
+      "name": "khushi khokhariya",
+      "email": "khushink2006@gmail.com",
+      "password": "khushi@214",
+      "role": "user",
+      "wishlist": []
+    },
+    {
+      "id": 1788689180263,
+      "name": "M",
+      "email": "malayrijiya45@gmail.com",
+      "password": "mlyyy",
+      "role": "user",
+      "wishlist": []
+    }
+  ]
+}

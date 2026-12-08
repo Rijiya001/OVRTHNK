@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="OVRTHNK - considered everyday clothing." />
+    <title>OVRTHNK - Modern Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Complimentary shipping on orders over &#8377;2,000 <span aria-hidden="true">|</span> Easy 7 day returns</div>
+
+    <header class="site-header">
+      <a href="#top" class="brand" aria-label="OVRTHNK home">OVR<span>TH</span>NK</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#new">New in</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg></button>
+        <button class="cart-button" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Summer edit / 2026</p>
+          <h1>Made for<br /><em>moving differently.</em></h1>
+          <p class="hero-description">Easy silhouettes. Better fabrics. Pieces that go wherever your day takes you.</p>
+          <a class="round-link" href="#shop">Shop the edit</a>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=90" alt="Model in relaxed minimal clothing" />
+          <span class="photo-label">01 / Everyday uniform</span>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>DESIGNED<br />FOR THE<br />IN-BETWEEN</span></div>
+      </section>
+
+      <section class="category-strip" aria-label="Shop categories">
+        <a href="#shop" data-filter="All">All pieces <span>Shop</span></a>
+        <a href="#shop" data-filter="Tops">T-shirts & shirts <span>Shop</span></a>
+        <a href="#shop" data-filter="Bottoms">Denim & bottoms <span>Shop</span></a>
+        <a href="#shop" data-filter="Layers">Layers <span>Shop</span></a>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div><p class="eyebrow">The weekly rotation</p><h2>Good clothes, <em>no noise.</em></h2></div>
+          <div class="filter-wrap">
+            <button class="filter-button active" data-filter="All">All</button>
+            <button class="filter-button" data-filter="Tops">Tops</button>
+            <button class="filter-button" data-filter="Bottoms">Bottoms</button>
+            <button class="filter-button" data-filter="Layers">Layers</button>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="editorial" id="new">
+        <div class="editorial-photo"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=90" alt="Fashionably dressed person in a sunlit room" /></div>
+        <div class="editorial-copy"><p class="eyebrow">The details matter</p><h2>Not just a basic.</h2><p>We obsess over the small things - the weight of a tee, the drape of a trouser, the pocket that sits just right.</p><a href="#shop" class="text-link">Meet the collection</a></div>
+      </section>
+
+      <section class="values" id="story">
+        <p class="eyebrow">Our point of view</p>
+        <h2>Less, but <em>better.</em></h2>
+        <div class="value-grid">
+          <article><span>01</span><h3>Wear it on repeat</h3><p>Timeless essentials made to outlast a trend cycle.</p></article>
+          <article><span>02</span><h3>Feel good in it</h3><p>Soft, considered fabrics that get better with every wear.</p></article>
+          <article><span>03</span><h3>For every body</h3><p>Modern fits for anyone who makes them their own.</p></article>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow">A note from us, occasionally</p>
+        <h2>Keep it <em>interesting.</em></h2>
+        <form id="newsletter-form"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required /><button aria-label="Subscribe">Join</button></form>
+        <p class="form-message" id="form-message"></p>
+      </section>
+    </main>
+
+    <footer><a class="brand" href="#top">OVR<span>TH</span>NK</a><p>Clothes for the in-between.</p><div><a href="#shop">Instagram</a><a href="#shop">Contact</a><a href="#shop">Shipping & returns</a></div><small>(c) 2026 OVRTHNK</small></footer>
+
+    <aside class="cart-panel" id="cart-panel" aria-label="Shopping bag" aria-hidden="true">
+      <div class="cart-header"><h2>Your bag <span id="cart-title-count">(0)</span></h2><button class="close-cart" aria-label="Close bag">Close</button></div>
+      <div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is feeling light.<br />Add something good.</p></div>
+      <div class="cart-footer"><div><span>Subtotal</span><strong id="cart-total">&#8377;0</strong></div><small>Shipping calculated at checkout.</small><button class="checkout-button">Checkout</button></div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <dialog id="product-modal"><button class="modal-close" aria-label="Close">Close</button><div id="modal-content"></div></dialog>
+    <div class="search-bar" id="search-bar"><input id="search-input" placeholder="Search pieces..." aria-label="Search products" /><button class="search-close">Close</button></div>
+    <script src="app.js"></script>
+  </body>
+</html>
+    <dialog id="checkout-modal" aria-label="Checkout">
+      <button class="modal-close checkout-close" aria-label="Close checkout">&times;</button>
+      <section class="checkout-wrap" id="checkout-content">
+        <div class="checkout-heading"><p class="eyebrow">Secure checkout</p><h2>Almost <em>there.</em></h2><p>Delivery across India &middot; Free shipping over &#8377;2,000</p></div>
+        <form id="checkout-form" class="checkout-form"><div class="form-section"><p class="form-title">Contact</p><label>Full name<input name="name" autocomplete="name" required /></label><label>Email address<input name="email" type="email" autocomplete="email" required /></label><label>Phone number<input name="phone" inputmode="tel" autocomplete="tel" required /></label></div><div class="form-section"><p class="form-title">Delivery</p><label>Address<input name="address" autocomplete="street-address" required /></label><div class="form-row"><label>City<input name="city" autocomplete="address-level2" required /></label><label>Pincode<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code" required /></label></div></div><div class="form-section"><p class="form-title">Payment</p><label class="payment-option"><input type="radio" name="paymentMethod" value="upi" checked /><span><b>UPI / Card</b><small>Secure demo payment</small></span></label><label class="payment-option"><input type="radio" name="paymentMethod" value="cod" /><span><b>Cash on delivery</b><small>Pay when your order arrives</small></span></label></div><p class="checkout-error" id="checkout-error" role="alert"></p><button class="place-order" type="submit">Place order <span id="checkout-total">&#8377;0</span></button></form>
+        <aside class="checkout-summary"><p class="form-title">Your order</p><div id="checkout-items"></div><div class="summary-line"><span>Subtotal</span><span id="summary-subtotal">&#8377;0</span></div><div class="summary-line"><span>Shipping</span><span id="summary-shipping">&#8377;0</span></div><div class="summary-line summary-total"><b>Total</b><b id="summary-total">&#8377;0</b></div></aside>
+      </section>
+    </dialog>
+    <dialog id="success-modal" aria-label="Order confirmed"><section class="success-content"><div class="success-mark">&check;</div><p class="eyebrow">Order confirmed</p><h2>That&rsquo;s <em>very</em><br />good taste.</h2><p id="success-text"></p><button class="done-button">Back to OVRTHNK</button></section></dialog>
+
+

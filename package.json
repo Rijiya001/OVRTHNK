@@ -1,0 +1,12 @@
+{
+  "name": "ovrthnk-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OVRTHNK fashion storefront with a dependency-free Node.js backend.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx concurrently \"node server.js\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm install && npm run build",
+    "check": "node --check server.js"
+  }
+}
